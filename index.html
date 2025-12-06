@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satranç Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>♔ Satranç Oyunu ♚</h1>
+            <div class="game-info">
+                <div class="player-info">
+                    <span class="current-player">Sıra: <strong id="currentPlayer">Beyaz</strong></span>
+                </div>
+                <div class="game-status">
+                    <span id="gameStatus">Oyun Devam Ediyor</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-board-container">
+            <div class="board-wrapper">
+                <div id="chessboard" class="chessboard"></div>
+            </div>
+            
+            <div class="controls">
+                <button id="resetBtn" class="btn">Yeni Oyun</button>
+                <button id="undoBtn" class="btn">Geri Al</button>
+                <button id="botModeBtn" class="btn btn-toggle">Bot Modu: Kapalı</button>
+            </div>
+        </div>
+
+        <div class="move-history">
+            <h3>Hamle Geçmişi</h3>
+            <div id="moveList" class="move-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
